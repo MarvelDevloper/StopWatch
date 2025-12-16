@@ -1,0 +1,53 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.full-screen{
+    display: flex;
+    overflow:auto;
+    padding: 20px;
+    flex-direction: column;
+    background-color: black;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    max-height: 100vh;
+    align-items: center;
+}
+.counter{
+    font-size: 100px;
+    margin: 10px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: black;
+    height: auto;
+    gap: 10px;
+    color: white;
+    align-items: center;
+}
+
+.sub-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+button{
+    max-width: 100px;
+    min-width: 100px;
+    max-height: 30px;
+    min-height: 30px;
+}
+
+.logging{
+    max-height: 150px;
+    width: 200px;
+    overflow-y: auto;
+    text-align: center;
+}
